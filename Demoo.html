@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BookRec</title>
+
+<style>
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Header */
+header{
+    background:#222;
+    color:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo span{
+    color:#ff7a00;
+}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ff7a00;
+}
+
+/* Intro Section */
+.intro{
+    height:80vh;
+    background:linear-gradient(to right,#ffe0c3,#ffffff);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.intro h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.intro p{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:#ff7a00;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+/* Book Section */
+.book{
+    padding:50px;
+    text-align:center;
+    background:#f4f4f4;
+}
+
+.card{
+    width:300px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.card h2{
+    margin-top:15px;
+    color:#333;
+}
+
+.card h3{
+    color:#777;
+    margin:10px 0;
+}
+
+.card p{
+    font-size:15px;
+}
+
+/* Quote Section */
+.quote{
+    background:#222;
+    color:white;
+    padding:40px;
+    text-align:center;
+}
+
+.q{
+    font-size:20px;
+    margin:15px 0;
+}
+
+.author{
+    color:#ff7a00;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <h2 class="logo">Book<span>Rec</span></h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Genre</a>
+        <a href="#">Sign In</a>
+    </nav>
+</header>
+
+<!-- Intro Section -->
+<section class="intro">
+    <h1>Welcome to BookRec</h1>
+    <p>Discover amazing books and fall in love with reading again.</p>
+    <a class="btn" href="#book">Explore</a>
+</section>
+
+<!-- Book Section -->
+<section id="book" class="book">
+    <h1>Book of the Week</h1>
+
+    <div class="card">
+        <img src="https://covers.openlibrary.org/b/id/8231856-L.jpg">
+
+        <h2>The Alchemist</h2>
+        <h3>Author: Paulo Coelho</h3>
+
+        <p>
+        A shepherd boy travels in search of treasure but discovers
+        his destiny and purpose in life.
+        </p>
+    </div>
+</section>
+
+<!-- Quote Section -->
+<section class="quote">
+    <h1>Quote of the Day</h1>
+    <p class="q">“And, when you want something, all the universe conspires in helping you to achieve it.”</p>
+    <p class="author">– Paulo Coelho</p>
+</section>
+
+</body>
+</html>
+
